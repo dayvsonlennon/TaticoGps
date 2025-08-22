@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tático GPS - Rastreamento Veicular</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-red-700 to-black p-5 shadow-md">
+    <div class="container mx-auto flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <img src="logo.png" alt="Tático GPS" class="h-12 w-12 rounded-full">
+        <h1 class="text-2xl font-bold">Tático GPS</h1>
+      </div>
+      <nav>
+        <a href="#servicos" class="mx-3 hover:text-red-400">Serviços</a>
+        <a href="#sobre" class="mx-3 hover:text-red-400">Sobre</a>
+        <a href="#contato" class="mx-3 hover:text-red-400">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-cover bg-center text-center py-20" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('logo.png');">
+    <h2 class="text-4xl font-bold mb-4 text-red-500">Proteja seu veículo com Tático GPS</h2>
+    <p class="text-lg mb-6">Tecnologia de rastreamento e segurança veicular de última geração.</p>
+    <a href="#contato" class="bg-red-600 px-6 py-3 rounded-lg text-white font-semibold hover:bg-red-700 transition">
+      Solicitar Orçamento
+    </a>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="py-16 container mx-auto text-center">
+    <h3 class="text-3xl font-bold mb-10 text-red-500">Nossos Serviços</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-gray-900 shadow-md rounded-lg p-6 hover:scale-105 transition">
+        <h4 class="text-xl font-bold mb-3 text-red-400">📍 Rastreamento 24h</h4>
+        <p>Localize seu veículo em tempo real com precisão e segurança.</p>
+      </div>
+      <div class="bg-gray-900 shadow-md rounded-lg p-6 hover:scale-105 transition">
+        <h4 class="text-xl font-bold mb-3 text-red-400">🔒 Segurança Avançada</h4>
+        <p>Travas digitais, alertas e monitoramento que dificultam a ação de ladrões.</p>
+      </div>
+      <div class="bg-gray-900 shadow-md rounded-lg p-6 hover:scale-105 transition">
+        <h4 class="text-xl font-bold mb-3 text-red-400">📊 Relatórios Inteligentes</h4>
+        <p>Acompanhe histórico de rotas, velocidade e relatórios completos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="bg-gray-800 py-16 text-center">
+    <h3 class="text-3xl font-bold mb-6 text-red-500">Sobre Nós</h3>
+    <p class="max-w-2xl mx-auto text-gray-300">
+      A <strong class="text-red-400">Tático GPS</strong> é referência em rastreamento veicular, oferecendo tecnologia de ponta
+      para proteger seu patrimônio e garantir sua tranquilidade.
+    </p>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-16 container mx-auto text-center">
+    <h3 class="text-3xl font-bold mb-6 text-red-500">Entre em Contato</h3>
+    <p class="mb-6 text-gray-300">Solicite um orçamento ou tire suas dúvidas com nossa equipe.</p>
+    <a href="https://wa.me/5581995215640" target="_blank"
+       class="bg-green-600 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-green-700 transition">
+       📲 Falar no WhatsApp
